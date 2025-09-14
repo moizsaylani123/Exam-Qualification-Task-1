@@ -1,0 +1,383 @@
+body{
+    font-family: "Roboto", sans-serif;
+    padding: none;
+    margin: none;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 75px;
+    box-shadow: 1px 6px 10px rgba(0, 0, 0, 0.185);
+    position: sticky;
+    top: 1px;
+    z-index: 2;
+    background-color: rgba(255, 255, 255, 0.089);
+    backdrop-filter: blur(12px);
+}
+.navbar > .navlogo{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    width: 40%;
+    /* border: 1px solid red; */
+}
+.navbar > .navlinks{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 50%;
+    height: 80%;
+    list-style-type: none;
+    text-transform: capitalize;
+    font-weight: bold;
+    /* border: 1px solid red; */
+}
+.navbar > .navlinks > li > a:hover{
+    color: rgb(255, 123, 0);
+}
+.navbar > .navlinks > li > a{
+    text-decoration: none;
+    color: black;
+    transition: 0.2s;
+}
+.navbar > .navlinks > .button{
+    color: rgb(255, 255, 255);
+    background-color: rgb(255, 123, 0);
+    padding: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.4s ease;
+}
+.navbar > .navlinks > .button:hover{
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.767);
+    transform: translateY(-6px);
+    text-shadow: 0px 0px 8px white;
+}
+/* nav end */
+/* main starts here */
+.main{
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 600px;
+    /* border: 1px solid red; */
+}
+.main::selection{
+    background-color: rgb(129, 129, 129);
+}
+.textdiv{
+    width: 50%;
+    padding: 60px;
+    /* border: 1px solid rgb(51, 255, 0); */
+    height: 100%;
+    box-sizing: border-box;
+    background-color: rgb(255, 216, 216);
+}
+.textdiv > .up-para{
+    text-transform: uppercase;
+    color: rgb(255, 123, 0);
+    font-weight: bold;
+}   
+.textdiv > .main-text{
+    font-size: 60px;
+}
+.textdiv > .down-para{
+    font-size: 18px;
+}
+.textdiv > .main-btn{
+    padding: 24px;
+    width: 220px;
+    font-size: 18px;
+    border: none;
+    background-color: rgb(255, 123, 0);
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-top: 36px;
+    transition: 0.3s ease;
+}
+.textdiv > .main-btn:hover{
+    transform: translateY(-5px);
+    box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.425);
+    background-image: linear-gradient(rgba(255, 115, 0, 0.979), rgb(255, 145, 0));
+}
+.imgdiv{
+    width: 50%;
+    /* border: 1px solid rgb(25, 0, 255); */
+    overflow: hidden;
+}
+.imgdiv > img{
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+}
+/* end of main */
+/* service starts */
+.service{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid red; */
+}
+.service > .text{
+    width: 50%;
+    padding: 50px;
+    font-size: 30px;
+}
+.service > .para{
+    width: 50%;
+    padding: 50px;
+    color: grey;
+}
+/* end of service */
+/* cards starts here */
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+.cards > div{
+    width: 30%;
+    border-top: 1px solid rgb(194, 194, 194);
+    border-bottom: 1px solid rgb(194, 194, 194);
+    padding: 36px;
+    box-sizing: border-box;
+    margin: 20px;
+    transition: 0.3s ease;
+}
+.cards > div:hover{
+    border-top: none;
+    border-bottom: none;
+}
+.cards > div > h3{
+    font-size: 24px;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+.cards > div > h3:hover{
+    color: rgb(255, 123, 0);
+}
+.cards > div > p{
+    color: grey;
+    margin-top: 34px;
+    margin-bottom: 34px;
+}
+.cards > div > button{
+    border-bottom: 1px solid black;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+.cards > div > button:hover{
+    color: rgb(255, 123, 0);
+    border-color: rgb(255, 123, 0);
+    word-spacing: 3px;
+    letter-spacing: 1px;
+}
+/* cards end here */
+/* chef div starts here */
+.chef{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    margin-top: 20px;
+    width: 100%;
+    overflow: hidden;
+}
+.chef > .imgdiv{
+    width: 50%;
+    height: 700px;
+}
+.chef > .imgdiv > img{
+    width: 100%;
+    height: 100%;
+}
+.chef > .textdiv-2{
+    height: 610px;
+    width: 50%;
+    padding: 50px;
+    box-sizing: border-box;
+}
+.chef > .textdiv-2 > h3{
+    font-size: 50px;
+}
+.chef > .textdiv-2 > p{
+    font-size: 18px;
+    color: grey;
+}
+.chef > .textdiv-2 > h4{
+    font-size: 22px;
+}
+.chef > .textdiv-2 > h5{
+    font-size: 26px;
+}
+/* end of chef */
+/* start of pricing */
+.main-pricing{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-direction: column;
+    /* background-color: aquamarine; */
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 1000px;
+    overflow: hidden;
+}
+.main-pricing > .pricing-text{
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    width: 100%;
+    height: 1000px;
+    text-align: center;
+    /* border: 1px solid rgb(200, 255, 0); */
+    background-color: rgb(255, 123, 0);
+    z-index: 1;
+    position: relative;
+}
+.main-pricing > .pricing-text > div{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* border: 1px solid blue; */
+    /* background-color: aqua; */
+    z-index: 2;
+}
+.main-pricing > .pricing-text > div > h3{
+    text-transform: capitalize;
+    font-size: 30px;
+    color: white;
+}
+.main-pricing > .pricing-text > div > p{
+    color: rgb(255, 255, 255);
+    width: 50%;
+}
+.pricing-cards{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    position: relative;
+    /* border: 1px solid black; */
+}
+.pricing-cards > div{
+    position: relative;
+    z-index: 3;
+    width: 30%;
+    height: 530px;
+    /* border: 1px solid red; */
+    background-color: rgb(255, 255, 255);
+    margin: 5px;
+    transform: translateY(-220px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 12px;
+    box-sizing: border-box;
+}
+.main-pricing > .pricing-cards > div >button{
+    /* border: 2px solid black; */
+    color: black;
+    text-transform: capitalize;
+    border-radius: 100px;
+    padding: 8px;
+    width: 120px;
+    transform: translateY(12px);
+}
+.main-pricing > .pricing-cards > div > h3{
+    color: rgb(255, 145, 0);
+    font-size: 50px;
+    line-height: 0px;
+}
+.main-pricing > .pricing-cards > div > p{
+    width: 70%;
+    color: rgb(92, 92, 92);
+    font-weight: bold;
+}
+.main-pricing > .pricing-cards > div > h4{
+    width: 80%;
+    color: grey;
+}
+.main-pricing > .pricing-cards > div > .pricing-btn{
+    color: white;
+    background-color: rgb(255, 145, 0);
+    border: none;
+    padding: 16px;
+    width: 50%;
+    font-size: 18px;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+.main-pricing > .pricing-cards > div > .pricing-btn:hover{
+    background-color: black;
+    transform: translateY(-5px);
+    text-shadow: 0px 0px 6px white;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.452);
+}
+/*  */
+/*  */
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    /* border: 1px solid red; */
+    background-color: black;
+    color: white;
+}
+.footer > .first{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 25%;
+    height: 300px;
+    padding: 12px;
+    text-align: center;
+    /* border: 1px solid red; */
+}
+.footer > .second{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 25%;
+}
+.footer > .second > p{
+    color: rgb(199, 199, 199);
+}
+.footer > .third{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 25%;
+}
+.footer > .third > p{
+    color: rgb(199, 199, 199);
+}
+.footer > .fourth{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 25%;
+}
+.footer > .fourth > p{
+    color: rgb(199, 199, 199);
+}
